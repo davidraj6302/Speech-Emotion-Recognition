@@ -1,0 +1,886 @@
+{
+  "german_emodb_verified_transcripts": [
+    {
+      "dataset": "Berlin EmoDB (German held-out test subset)",
+      "model_size": "tiny",
+      "mode": "auto_detect",
+      "num_recordings": 20,
+      "transcribed_ok": 20,
+      "failed": 0,
+      "exact_normalized_matches": 4,
+      "wer": 0.1823,
+      "cer": 0.0692,
+      "language_accuracy": 1.0,
+      "sample_rows": [
+        {
+          "file": "12a01Fb.wav",
+          "emotion": "Happy",
+          "reference": "Der Lappen liegt auf dem Eisschrank.",
+          "hypothesis": "der Lappen liegt auf dem Allschrank.",
+          "detected_language": "de",
+          "wer": 0.1667,
+          "cer": 0.0857
+        },
+        {
+          "file": "12a05Lb.wav",
+          "emotion": "Boredom",
+          "reference": "Das schwarze Stück Papier befindet sich da oben neben dem Holzstück.",
+          "hypothesis": "Das schwarze Blattpapier befindet sich da oben, neben dem Holzstück.",
+          "detected_language": "de",
+          "wer": 0.1818,
+          "cer": 0.0896
+        },
+        {
+          "file": "12b02Fb.wav",
+          "emotion": "Happy",
+          "reference": "Sie haben es gerade hochgetragen und jetzt gehen sie wieder runter.",
+          "hypothesis": "Sie haben es gerade hoch getragen und jetzt gehen Sie wieder runter.",
+          "detected_language": "de",
+          "wer": 0.1818,
+          "cer": 0.0152
+        },
+        {
+          "file": "12b10Ld.wav",
+          "emotion": "Boredom",
+          "reference": "Die wird auf dem Platz sein, wo wir sie immer hinlegen.",
+          "hypothesis": "Die wird auf dem Platz sein, wo wir sie immer inlegen.",
+          "detected_language": "de",
+          "wer": 0.0909,
+          "cer": 0.0189
+        },
+        {
+          "file": "14a02La.wav",
+          "emotion": "Boredom",
+          "reference": "Das will sie am Mittwoch abgeben.",
+          "hypothesis": "dass wir sie am Mittwoch abgeben.",
+          "detected_language": "de",
+          "wer": 0.3333,
+          "cer": 0.0938
+        },
+        {
+          "file": "14a04Wc.wav",
+          "emotion": "Angry",
+          "reference": "Heute abend könnte ich es ihm sagen.",
+          "hypothesis": "Heute Abend könnte ich es ihm sagen.",
+          "detected_language": "de",
+          "wer": 0.0,
+          "cer": 0.0
+        },
+        {
+          "file": "14a07Aa.wav",
+          "emotion": "Fear",
+          "reference": "In sieben Stunden wird es soweit sein.",
+          "hypothesis": "In sieben Stunden wird es weit sein.",
+          "detected_language": "de",
+          "wer": 0.1429,
+          "cer": 0.0541
+        },
+        {
+          "file": "14b01Fc.wav",
+          "emotion": "Happy",
+          "reference": "Was sind denn das für Tüten, die da unter dem Tisch stehen.",
+          "hypothesis": "Hast du denn das für töten, die da unter dem Tisch stehen?",
+          "detected_language": "de",
+          "wer": 0.25,
+          "cer": 0.1228
+        },
+        {
+          "file": "14b03Lb.wav",
+          "emotion": "Boredom",
+          "reference": "An den Wochenenden bin ich jetzt immer nach Hause gefahren und habe Agnes besucht.",
+          "hypothesis": "An den Wochen einen bin ich jetzt immer nach Hause gefahren und hab Agnes besucht.",
+          "detected_language": "de",
+          "wer": 0.2143,
+          "cer": 0.0494
+        },
+        {
+          "file": "14b10Eb.wav",
+          "emotion": "Disgust",
+          "reference": "Die wird auf dem Platz sein, wo wir sie immer hinlegen.",
+          "hypothesis": "Die wird auf dem Platz sein, wo wir sie immer hinlegen.",
+          "detected_language": "de",
+          "wer": 0.0,
+          "cer": 0.0
+        }
+      ]
+    },
+    {
+      "dataset": "Berlin EmoDB (German held-out test subset)",
+      "model_size": "tiny",
+      "mode": "manual_de",
+      "num_recordings": 20,
+      "transcribed_ok": 20,
+      "failed": 0,
+      "exact_normalized_matches": 4,
+      "wer": 0.1823,
+      "cer": 0.0692,
+      "language_accuracy": 1.0,
+      "sample_rows": [
+        {
+          "file": "12a01Fb.wav",
+          "emotion": "Happy",
+          "reference": "Der Lappen liegt auf dem Eisschrank.",
+          "hypothesis": "der Lappen liegt auf dem Allschrank.",
+          "detected_language": "de",
+          "wer": 0.1667,
+          "cer": 0.0857
+        },
+        {
+          "file": "12a05Lb.wav",
+          "emotion": "Boredom",
+          "reference": "Das schwarze Stück Papier befindet sich da oben neben dem Holzstück.",
+          "hypothesis": "Das schwarze Blattpapier befindet sich da oben, neben dem Holzstück.",
+          "detected_language": "de",
+          "wer": 0.1818,
+          "cer": 0.0896
+        },
+        {
+          "file": "12b02Fb.wav",
+          "emotion": "Happy",
+          "reference": "Sie haben es gerade hochgetragen und jetzt gehen sie wieder runter.",
+          "hypothesis": "Sie haben es gerade hoch getragen und jetzt gehen Sie wieder runter.",
+          "detected_language": "de",
+          "wer": 0.1818,
+          "cer": 0.0152
+        },
+        {
+          "file": "12b10Ld.wav",
+          "emotion": "Boredom",
+          "reference": "Die wird auf dem Platz sein, wo wir sie immer hinlegen.",
+          "hypothesis": "Die wird auf dem Platz sein, wo wir sie immer inlegen.",
+          "detected_language": "de",
+          "wer": 0.0909,
+          "cer": 0.0189
+        },
+        {
+          "file": "14a02La.wav",
+          "emotion": "Boredom",
+          "reference": "Das will sie am Mittwoch abgeben.",
+          "hypothesis": "dass wir sie am Mittwoch abgeben.",
+          "detected_language": "de",
+          "wer": 0.3333,
+          "cer": 0.0938
+        },
+        {
+          "file": "14a04Wc.wav",
+          "emotion": "Angry",
+          "reference": "Heute abend könnte ich es ihm sagen.",
+          "hypothesis": "Heute Abend könnte ich es ihm sagen.",
+          "detected_language": "de",
+          "wer": 0.0,
+          "cer": 0.0
+        },
+        {
+          "file": "14a07Aa.wav",
+          "emotion": "Fear",
+          "reference": "In sieben Stunden wird es soweit sein.",
+          "hypothesis": "In sieben Stunden wird es weit sein.",
+          "detected_language": "de",
+          "wer": 0.1429,
+          "cer": 0.0541
+        },
+        {
+          "file": "14b01Fc.wav",
+          "emotion": "Happy",
+          "reference": "Was sind denn das für Tüten, die da unter dem Tisch stehen.",
+          "hypothesis": "Hast du denn das für töten, die da unter dem Tisch stehen?",
+          "detected_language": "de",
+          "wer": 0.25,
+          "cer": 0.1228
+        },
+        {
+          "file": "14b03Lb.wav",
+          "emotion": "Boredom",
+          "reference": "An den Wochenenden bin ich jetzt immer nach Hause gefahren und habe Agnes besucht.",
+          "hypothesis": "An den Wochen einen bin ich jetzt immer nach Hause gefahren und hab Agnes besucht.",
+          "detected_language": "de",
+          "wer": 0.2143,
+          "cer": 0.0494
+        },
+        {
+          "file": "14b10Eb.wav",
+          "emotion": "Disgust",
+          "reference": "Die wird auf dem Platz sein, wo wir sie immer hinlegen.",
+          "hypothesis": "Die wird auf dem Platz sein, wo wir sie immer hinlegen.",
+          "detected_language": "de",
+          "wer": 0.0,
+          "cer": 0.0
+        }
+      ]
+    },
+    {
+      "dataset": "Berlin EmoDB (German held-out test subset)",
+      "model_size": "small",
+      "mode": "auto_detect",
+      "num_recordings": 20,
+      "transcribed_ok": 20,
+      "failed": 0,
+      "exact_normalized_matches": 12,
+      "wer": 0.0573,
+      "cer": 0.026,
+      "language_accuracy": 1.0,
+      "sample_rows": [
+        {
+          "file": "12a01Fb.wav",
+          "emotion": "Happy",
+          "reference": "Der Lappen liegt auf dem Eisschrank.",
+          "hypothesis": "Der Lappen liegt auf dem Allschrank.",
+          "detected_language": "de",
+          "wer": 0.1667,
+          "cer": 0.0857
+        },
+        {
+          "file": "12a05Lb.wav",
+          "emotion": "Boredom",
+          "reference": "Das schwarze Stück Papier befindet sich da oben neben dem Holzstück.",
+          "hypothesis": "Das schwarze Blatt Papier befindet sich da oben, neben dem Holzstück.",
+          "detected_language": "de",
+          "wer": 0.0909,
+          "cer": 0.0746
+        },
+        {
+          "file": "12b02Fb.wav",
+          "emotion": "Happy",
+          "reference": "Sie haben es gerade hochgetragen und jetzt gehen sie wieder runter.",
+          "hypothesis": "Sie haben es gerade hochgetragen und jetzt gehen sie wieder runter.",
+          "detected_language": "de",
+          "wer": 0.0,
+          "cer": 0.0
+        },
+        {
+          "file": "12b10Ld.wav",
+          "emotion": "Boredom",
+          "reference": "Die wird auf dem Platz sein, wo wir sie immer hinlegen.",
+          "hypothesis": "Die wird auf dem Platz sein, wo wir sie immer hinlegen.",
+          "detected_language": "de",
+          "wer": 0.0,
+          "cer": 0.0
+        },
+        {
+          "file": "14a02La.wav",
+          "emotion": "Boredom",
+          "reference": "Das will sie am Mittwoch abgeben.",
+          "hypothesis": "das wir sie am Mittwoch abgeben.",
+          "detected_language": "de",
+          "wer": 0.1667,
+          "cer": 0.0625
+        },
+        {
+          "file": "14a04Wc.wav",
+          "emotion": "Angry",
+          "reference": "Heute abend könnte ich es ihm sagen.",
+          "hypothesis": "Heute Abend könnte ich es ihm sagen.",
+          "detected_language": "de",
+          "wer": 0.0,
+          "cer": 0.0
+        },
+        {
+          "file": "14a07Aa.wav",
+          "emotion": "Fear",
+          "reference": "In sieben Stunden wird es soweit sein.",
+          "hypothesis": "In sieben Stunden wird es weit sein.",
+          "detected_language": "de",
+          "wer": 0.1429,
+          "cer": 0.0541
+        },
+        {
+          "file": "14b01Fc.wav",
+          "emotion": "Happy",
+          "reference": "Was sind denn das für Tüten, die da unter dem Tisch stehen.",
+          "hypothesis": "Was sind denn das für Tüten, die da unter dem Tisch stehen?",
+          "detected_language": "de",
+          "wer": 0.0,
+          "cer": 0.0
+        },
+        {
+          "file": "14b03Lb.wav",
+          "emotion": "Boredom",
+          "reference": "An den Wochenenden bin ich jetzt immer nach Hause gefahren und habe Agnes besucht.",
+          "hypothesis": "An den Wochenenden bin ich jetzt immer nach Hause gefahren und hab Agnes besucht.",
+          "detected_language": "de",
+          "wer": 0.0714,
+          "cer": 0.0123
+        },
+        {
+          "file": "14b10Eb.wav",
+          "emotion": "Disgust",
+          "reference": "Die wird auf dem Platz sein, wo wir sie immer hinlegen.",
+          "hypothesis": "Die wird auf dem Platz sein, wo wir sie immer hinlegen.",
+          "detected_language": "de",
+          "wer": 0.0,
+          "cer": 0.0
+        }
+      ]
+    },
+    {
+      "dataset": "Berlin EmoDB (German held-out test subset)",
+      "model_size": "small",
+      "mode": "manual_de",
+      "num_recordings": 20,
+      "transcribed_ok": 20,
+      "failed": 0,
+      "exact_normalized_matches": 12,
+      "wer": 0.0573,
+      "cer": 0.026,
+      "language_accuracy": 1.0,
+      "sample_rows": [
+        {
+          "file": "12a01Fb.wav",
+          "emotion": "Happy",
+          "reference": "Der Lappen liegt auf dem Eisschrank.",
+          "hypothesis": "Der Lappen liegt auf dem Allschrank.",
+          "detected_language": "de",
+          "wer": 0.1667,
+          "cer": 0.0857
+        },
+        {
+          "file": "12a05Lb.wav",
+          "emotion": "Boredom",
+          "reference": "Das schwarze Stück Papier befindet sich da oben neben dem Holzstück.",
+          "hypothesis": "Das schwarze Blatt Papier befindet sich da oben, neben dem Holzstück.",
+          "detected_language": "de",
+          "wer": 0.0909,
+          "cer": 0.0746
+        },
+        {
+          "file": "12b02Fb.wav",
+          "emotion": "Happy",
+          "reference": "Sie haben es gerade hochgetragen und jetzt gehen sie wieder runter.",
+          "hypothesis": "Sie haben es gerade hochgetragen und jetzt gehen sie wieder runter.",
+          "detected_language": "de",
+          "wer": 0.0,
+          "cer": 0.0
+        },
+        {
+          "file": "12b10Ld.wav",
+          "emotion": "Boredom",
+          "reference": "Die wird auf dem Platz sein, wo wir sie immer hinlegen.",
+          "hypothesis": "Die wird auf dem Platz sein, wo wir sie immer hinlegen.",
+          "detected_language": "de",
+          "wer": 0.0,
+          "cer": 0.0
+        },
+        {
+          "file": "14a02La.wav",
+          "emotion": "Boredom",
+          "reference": "Das will sie am Mittwoch abgeben.",
+          "hypothesis": "das wir sie am Mittwoch abgeben.",
+          "detected_language": "de",
+          "wer": 0.1667,
+          "cer": 0.0625
+        },
+        {
+          "file": "14a04Wc.wav",
+          "emotion": "Angry",
+          "reference": "Heute abend könnte ich es ihm sagen.",
+          "hypothesis": "Heute Abend könnte ich es ihm sagen.",
+          "detected_language": "de",
+          "wer": 0.0,
+          "cer": 0.0
+        },
+        {
+          "file": "14a07Aa.wav",
+          "emotion": "Fear",
+          "reference": "In sieben Stunden wird es soweit sein.",
+          "hypothesis": "In sieben Stunden wird es weit sein.",
+          "detected_language": "de",
+          "wer": 0.1429,
+          "cer": 0.0541
+        },
+        {
+          "file": "14b01Fc.wav",
+          "emotion": "Happy",
+          "reference": "Was sind denn das für Tüten, die da unter dem Tisch stehen.",
+          "hypothesis": "Was sind denn das für Tüten, die da unter dem Tisch stehen?",
+          "detected_language": "de",
+          "wer": 0.0,
+          "cer": 0.0
+        },
+        {
+          "file": "14b03Lb.wav",
+          "emotion": "Boredom",
+          "reference": "An den Wochenenden bin ich jetzt immer nach Hause gefahren und habe Agnes besucht.",
+          "hypothesis": "An den Wochenenden bin ich jetzt immer nach Hause gefahren und hab Agnes besucht.",
+          "detected_language": "de",
+          "wer": 0.0714,
+          "cer": 0.0123
+        },
+        {
+          "file": "14b10Eb.wav",
+          "emotion": "Disgust",
+          "reference": "Die wird auf dem Platz sein, wo wir sie immer hinlegen.",
+          "hypothesis": "Die wird auf dem Platz sein, wo wir sie immer hinlegen.",
+          "detected_language": "de",
+          "wer": 0.0,
+          "cer": 0.0
+        }
+      ]
+    }
+  ],
+  "english_custom_audio_no_ref_transcript": [
+    {
+      "dataset": "Custom English (data/custom_audio)",
+      "model_size": "tiny",
+      "mode": "auto_detect",
+      "num_recordings": 15,
+      "non_empty_transcriptions": 15,
+      "failed_or_empty": 0,
+      "english_language_detection_rate": 1.0,
+      "samples": [
+        {
+          "file": "english_anger_1.wav",
+          "emotion": "Angry",
+          "hypothesis": "Stop disturbing me, I don't want to talk right now.",
+          "detected_language": "en",
+          "language_prob": 0.829
+        },
+        {
+          "file": "english_anger_2.wav",
+          "emotion": "Angry",
+          "hypothesis": "I am extremely angry about what happened today.",
+          "detected_language": "en",
+          "language_prob": 0.796
+        },
+        {
+          "file": "english_anger_3.wav",
+          "emotion": "Angry",
+          "hypothesis": "Why did you do this without asking me?",
+          "detected_language": "en",
+          "language_prob": 0.658
+        },
+        {
+          "file": "english_anger_4.wav",
+          "emotion": "Angry",
+          "hypothesis": "have completely ruined my plans.",
+          "detected_language": "en",
+          "language_prob": 0.333
+        },
+        {
+          "file": "english_anger_5.wav",
+          "emotion": "Angry",
+          "hypothesis": "It told you many times, but you never listen to me.",
+          "detected_language": "en",
+          "language_prob": 0.794
+        },
+        {
+          "file": "english_happiness_1.wav",
+          "emotion": "Happy",
+          "hypothesis": "Oh, I cannot believe this wonderful news.",
+          "detected_language": "en",
+          "language_prob": 0.775
+        },
+        {
+          "file": "english_happiness_2.wav",
+          "emotion": "Happy",
+          "hypothesis": "This is the best day of my life.",
+          "detected_language": "en",
+          "language_prob": 0.821
+        },
+        {
+          "file": "english_happiness_3.wav",
+          "emotion": "Happy",
+          "hypothesis": "I am really excited about my future.",
+          "detected_language": "en",
+          "language_prob": 0.87
+        },
+        {
+          "file": "english_happiness_4.wav",
+          "emotion": "Happy",
+          "hypothesis": "I am so happy to see you today.",
+          "detected_language": "en",
+          "language_prob": 0.315
+        },
+        {
+          "file": "english_happiness_5.wav",
+          "emotion": "Happy",
+          "hypothesis": "I finally achieve my dream.",
+          "detected_language": "en",
+          "language_prob": 0.451
+        },
+        {
+          "file": "english_sadness_1.wav",
+          "emotion": "Sad",
+          "hypothesis": "I really thought things would turn out differently, I tried my best, but nothing seems to be working. I don't know what to do anymore.",
+          "detected_language": "en",
+          "language_prob": 0.626
+        },
+        {
+          "file": "english_sadness_2.wav",
+          "emotion": "Sad",
+          "hypothesis": "I miss those days when everything felt a, simple and happy. I wish I could go back and spend just one more day with the people I love.",
+          "detected_language": "en",
+          "language_prob": 0.479
+        },
+        {
+          "file": "english_sadness_3.wav",
+          "emotion": "Sad",
+          "hypothesis": "I trust you so much, I never expected things to end this way. I had to remember everything we went through together.",
+          "detected_language": "en",
+          "language_prob": 0.885
+        },
+        {
+          "file": "english_sadness_4.wav",
+          "emotion": "Sad",
+          "hypothesis": "I'm tired of pretending that everything is fine. Deep inside I feel broken and I don't know how long I can keep hiding it.",
+          "detected_language": "en",
+          "language_prob": 0.919
+        },
+        {
+          "file": "english_sadness_5.wav",
+          "emotion": "Sad",
+          "hypothesis": "Sometimes I feel like nobody understands me. I have so much to say, but there is no one around who will really listen. It feels very lonely.",
+          "detected_language": "en",
+          "language_prob": 0.816
+        }
+      ]
+    },
+    {
+      "dataset": "Custom English (data/custom_audio)",
+      "model_size": "tiny",
+      "mode": "manual_en",
+      "num_recordings": 15,
+      "non_empty_transcriptions": 15,
+      "failed_or_empty": 0,
+      "english_language_detection_rate": 1.0,
+      "samples": [
+        {
+          "file": "english_anger_1.wav",
+          "emotion": "Angry",
+          "hypothesis": "Stop disturbing me, I don't want to talk right now.",
+          "detected_language": "en",
+          "language_prob": 1.0
+        },
+        {
+          "file": "english_anger_2.wav",
+          "emotion": "Angry",
+          "hypothesis": "I am extremely angry about what happened today.",
+          "detected_language": "en",
+          "language_prob": 1.0
+        },
+        {
+          "file": "english_anger_3.wav",
+          "emotion": "Angry",
+          "hypothesis": "Why did you do this without asking me?",
+          "detected_language": "en",
+          "language_prob": 1.0
+        },
+        {
+          "file": "english_anger_4.wav",
+          "emotion": "Angry",
+          "hypothesis": "have completely ruined my plans.",
+          "detected_language": "en",
+          "language_prob": 1.0
+        },
+        {
+          "file": "english_anger_5.wav",
+          "emotion": "Angry",
+          "hypothesis": "It told you many times, but you never listen to me.",
+          "detected_language": "en",
+          "language_prob": 1.0
+        },
+        {
+          "file": "english_happiness_1.wav",
+          "emotion": "Happy",
+          "hypothesis": "Oh, I cannot believe this wonderful news.",
+          "detected_language": "en",
+          "language_prob": 1.0
+        },
+        {
+          "file": "english_happiness_2.wav",
+          "emotion": "Happy",
+          "hypothesis": "This is the best day of my life.",
+          "detected_language": "en",
+          "language_prob": 1.0
+        },
+        {
+          "file": "english_happiness_3.wav",
+          "emotion": "Happy",
+          "hypothesis": "I am really excited about my future.",
+          "detected_language": "en",
+          "language_prob": 1.0
+        },
+        {
+          "file": "english_happiness_4.wav",
+          "emotion": "Happy",
+          "hypothesis": "I am so happy to see you today.",
+          "detected_language": "en",
+          "language_prob": 1.0
+        },
+        {
+          "file": "english_happiness_5.wav",
+          "emotion": "Happy",
+          "hypothesis": "I finally achieve my dream.",
+          "detected_language": "en",
+          "language_prob": 1.0
+        },
+        {
+          "file": "english_sadness_1.wav",
+          "emotion": "Sad",
+          "hypothesis": "I really thought things would turn out differently, I tried my best, but nothing seems to be working. I don't know what to do anymore.",
+          "detected_language": "en",
+          "language_prob": 1.0
+        },
+        {
+          "file": "english_sadness_2.wav",
+          "emotion": "Sad",
+          "hypothesis": "I miss those days when everything felt a, simple and happy. I wish I could go back and spend just one more day with the people I love.",
+          "detected_language": "en",
+          "language_prob": 1.0
+        },
+        {
+          "file": "english_sadness_3.wav",
+          "emotion": "Sad",
+          "hypothesis": "I trust you so much, I never expected things to end this way. I had to remember everything we went through together.",
+          "detected_language": "en",
+          "language_prob": 1.0
+        },
+        {
+          "file": "english_sadness_4.wav",
+          "emotion": "Sad",
+          "hypothesis": "I'm tired of pretending that everything is fine. Deep inside I feel broken and I don't know how long I can keep hiding it.",
+          "detected_language": "en",
+          "language_prob": 1.0
+        },
+        {
+          "file": "english_sadness_5.wav",
+          "emotion": "Sad",
+          "hypothesis": "Sometimes I feel like nobody understands me. I have so much to say, but there is no one around who will really listen. It feels very lonely.",
+          "detected_language": "en",
+          "language_prob": 1.0
+        }
+      ]
+    },
+    {
+      "dataset": "Custom English (data/custom_audio)",
+      "model_size": "small",
+      "mode": "auto_detect",
+      "num_recordings": 15,
+      "non_empty_transcriptions": 15,
+      "failed_or_empty": 0,
+      "english_language_detection_rate": 1.0,
+      "samples": [
+        {
+          "file": "english_anger_1.wav",
+          "emotion": "Angry",
+          "hypothesis": "Stop disturbing me. I don't want to talk right now.",
+          "detected_language": "en",
+          "language_prob": 0.902
+        },
+        {
+          "file": "english_anger_2.wav",
+          "emotion": "Angry",
+          "hypothesis": "I'm extremely angry about what happened today.",
+          "detected_language": "en",
+          "language_prob": 0.819
+        },
+        {
+          "file": "english_anger_3.wav",
+          "emotion": "Angry",
+          "hypothesis": "Why did you do this without asking me?",
+          "detected_language": "en",
+          "language_prob": 0.717
+        },
+        {
+          "file": "english_anger_4.wav",
+          "emotion": "Angry",
+          "hypothesis": "I have completely ruined my plans.",
+          "detected_language": "en",
+          "language_prob": 0.473
+        },
+        {
+          "file": "english_anger_5.wav",
+          "emotion": "Angry",
+          "hypothesis": "I told you many times, but you never listened to me.",
+          "detected_language": "en",
+          "language_prob": 0.79
+        },
+        {
+          "file": "english_happiness_1.wav",
+          "emotion": "Happy",
+          "hypothesis": "How? I cannot believe this wonderful news.",
+          "detected_language": "en",
+          "language_prob": 0.853
+        },
+        {
+          "file": "english_happiness_2.wav",
+          "emotion": "Happy",
+          "hypothesis": "This is the best day of my life.",
+          "detected_language": "en",
+          "language_prob": 0.634
+        },
+        {
+          "file": "english_happiness_3.wav",
+          "emotion": "Happy",
+          "hypothesis": "I am really excited about my future.",
+          "detected_language": "en",
+          "language_prob": 0.811
+        },
+        {
+          "file": "english_happiness_4.wav",
+          "emotion": "Happy",
+          "hypothesis": "I am so happy to see you today.",
+          "detected_language": "en",
+          "language_prob": 0.796
+        },
+        {
+          "file": "english_happiness_5.wav",
+          "emotion": "Happy",
+          "hypothesis": "I finally achieve my dream.",
+          "detected_language": "en",
+          "language_prob": 0.283
+        },
+        {
+          "file": "english_sadness_1.wav",
+          "emotion": "Sad",
+          "hypothesis": "I really thought things would run out differently. I tried my best, but nothing seems to be working. I don't know what to do anymore.",
+          "detected_language": "en",
+          "language_prob": 0.937
+        },
+        {
+          "file": "english_sadness_2.wav",
+          "emotion": "Sad",
+          "hypothesis": "I miss those days when everything felt simple and happy. I wish I could go back and spend just one more day with the people I love.",
+          "detected_language": "en",
+          "language_prob": 0.956
+        },
+        {
+          "file": "english_sadness_3.wav",
+          "emotion": "Sad",
+          "hypothesis": "I trust you so much. I never expected things to end this way. I had to remember everything we went through together.",
+          "detected_language": "en",
+          "language_prob": 0.965
+        },
+        {
+          "file": "english_sadness_4.wav",
+          "emotion": "Sad",
+          "hypothesis": "I'm tired of pretending that everything is fine. Deep inside I feel broken and I don't know how long I can keep hiding it.",
+          "detected_language": "en",
+          "language_prob": 0.979
+        },
+        {
+          "file": "english_sadness_5.wav",
+          "emotion": "Sad",
+          "hypothesis": "Sometimes I feel like nobody understands me, I have so much to say, but there is no one around who really listens. It feels very lonely.",
+          "detected_language": "en",
+          "language_prob": 0.922
+        }
+      ]
+    },
+    {
+      "dataset": "Custom English (data/custom_audio)",
+      "model_size": "small",
+      "mode": "manual_en",
+      "num_recordings": 15,
+      "non_empty_transcriptions": 15,
+      "failed_or_empty": 0,
+      "english_language_detection_rate": 1.0,
+      "samples": [
+        {
+          "file": "english_anger_1.wav",
+          "emotion": "Angry",
+          "hypothesis": "Stop disturbing me. I don't want to talk right now.",
+          "detected_language": "en",
+          "language_prob": 1.0
+        },
+        {
+          "file": "english_anger_2.wav",
+          "emotion": "Angry",
+          "hypothesis": "I'm extremely angry about what happened today.",
+          "detected_language": "en",
+          "language_prob": 1.0
+        },
+        {
+          "file": "english_anger_3.wav",
+          "emotion": "Angry",
+          "hypothesis": "Why did you do this without asking me?",
+          "detected_language": "en",
+          "language_prob": 1.0
+        },
+        {
+          "file": "english_anger_4.wav",
+          "emotion": "Angry",
+          "hypothesis": "I have completely ruined my plans.",
+          "detected_language": "en",
+          "language_prob": 1.0
+        },
+        {
+          "file": "english_anger_5.wav",
+          "emotion": "Angry",
+          "hypothesis": "I told you many times, but you never listened to me.",
+          "detected_language": "en",
+          "language_prob": 1.0
+        },
+        {
+          "file": "english_happiness_1.wav",
+          "emotion": "Happy",
+          "hypothesis": "How? I cannot believe this wonderful news.",
+          "detected_language": "en",
+          "language_prob": 1.0
+        },
+        {
+          "file": "english_happiness_2.wav",
+          "emotion": "Happy",
+          "hypothesis": "This is the best day of my life.",
+          "detected_language": "en",
+          "language_prob": 1.0
+        },
+        {
+          "file": "english_happiness_3.wav",
+          "emotion": "Happy",
+          "hypothesis": "I am really excited about my future.",
+          "detected_language": "en",
+          "language_prob": 1.0
+        },
+        {
+          "file": "english_happiness_4.wav",
+          "emotion": "Happy",
+          "hypothesis": "I am so happy to see you today.",
+          "detected_language": "en",
+          "language_prob": 1.0
+        },
+        {
+          "file": "english_happiness_5.wav",
+          "emotion": "Happy",
+          "hypothesis": "I finally achieve my dream.",
+          "detected_language": "en",
+          "language_prob": 1.0
+        },
+        {
+          "file": "english_sadness_1.wav",
+          "emotion": "Sad",
+          "hypothesis": "I really thought things would run out differently. I tried my best, but nothing seems to be working. I don't know what to do anymore.",
+          "detected_language": "en",
+          "language_prob": 1.0
+        },
+        {
+          "file": "english_sadness_2.wav",
+          "emotion": "Sad",
+          "hypothesis": "I miss those days when everything felt simple and happy. I wish I could go back and spend just one more day with the people I love.",
+          "detected_language": "en",
+          "language_prob": 1.0
+        },
+        {
+          "file": "english_sadness_3.wav",
+          "emotion": "Sad",
+          "hypothesis": "I trust you so much. I never expected things to end this way. I had to remember everything we went through together.",
+          "detected_language": "en",
+          "language_prob": 1.0
+        },
+        {
+          "file": "english_sadness_4.wav",
+          "emotion": "Sad",
+          "hypothesis": "I'm tired of pretending that everything is fine. Deep inside I feel broken and I don't know how long I can keep hiding it.",
+          "detected_language": "en",
+          "language_prob": 1.0
+        },
+        {
+          "file": "english_sadness_5.wav",
+          "emotion": "Sad",
+          "hypothesis": "Sometimes I feel like nobody understands me, I have so much to say, but there is no one around who really listens. It feels very lonely.",
+          "detected_language": "en",
+          "language_prob": 1.0
+        }
+      ]
+    }
+  ]
+}

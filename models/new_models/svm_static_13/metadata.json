@@ -1,0 +1,239 @@
+{
+  "model_key": "svm_static_13",
+  "display_name": "SVM (Static 13 MFCC)",
+  "model_family": "classical_ml",
+  "dataset": "emodb",
+  "language": "deu",
+  "feature_config": "mfcc_static_13",
+  "input_dim": 65,
+  "classes": [
+    "Angry",
+    "Boredom",
+    "Disgust",
+    "Fear",
+    "Happy",
+    "Neutral",
+    "Sad"
+  ],
+  "train_samples": 304,
+  "test_samples": 231,
+  "speaker_disjoint": true,
+  "cv_protocol": "5-fold GroupKFold over 6 EmoDB training speakers",
+  "cv_best_macro_f1": 0.5365829312292785,
+  "best_params": {
+    "clf__C": 0.5,
+    "clf__gamma": "scale",
+    "clf__kernel": "rbf"
+  },
+  "cv_results": [
+    {
+      "params": {
+        "clf__C": 0.5,
+        "clf__gamma": "scale",
+        "clf__kernel": "rbf"
+      },
+      "mean_val_f1": 0.5365829312292785,
+      "std_val_f1": 0.08067640556690765,
+      "mean_train_f1": 0.9065864061898126
+    },
+    {
+      "params": {
+        "clf__C": 0.5,
+        "clf__gamma": "scale",
+        "clf__kernel": "linear"
+      },
+      "mean_val_f1": 0.4788348697797753,
+      "std_val_f1": 0.08608202932513323,
+      "mean_train_f1": 0.985661241350237
+    },
+    {
+      "params": {
+        "clf__C": 0.5,
+        "clf__gamma": "auto",
+        "clf__kernel": "rbf"
+      },
+      "mean_val_f1": 0.5365829312292785,
+      "std_val_f1": 0.08067640556690765,
+      "mean_train_f1": 0.9065864061898126
+    },
+    {
+      "params": {
+        "clf__C": 0.5,
+        "clf__gamma": "auto",
+        "clf__kernel": "linear"
+      },
+      "mean_val_f1": 0.4788348697797753,
+      "std_val_f1": 0.08608202932513323,
+      "mean_train_f1": 0.985661241350237
+    },
+    {
+      "params": {
+        "clf__C": 1.0,
+        "clf__gamma": "scale",
+        "clf__kernel": "rbf"
+      },
+      "mean_val_f1": 0.4958202105219942,
+      "std_val_f1": 0.09248562668115685,
+      "mean_train_f1": 0.9549560358034819
+    },
+    {
+      "params": {
+        "clf__C": 1.0,
+        "clf__gamma": "scale",
+        "clf__kernel": "linear"
+      },
+      "mean_val_f1": 0.48917412114047953,
+      "std_val_f1": 0.06393997328792879,
+      "mean_train_f1": 0.9949127408552394
+    },
+    {
+      "params": {
+        "clf__C": 1.0,
+        "clf__gamma": "auto",
+        "clf__kernel": "rbf"
+      },
+      "mean_val_f1": 0.4958202105219942,
+      "std_val_f1": 0.09248562668115685,
+      "mean_train_f1": 0.9549560358034819
+    },
+    {
+      "params": {
+        "clf__C": 1.0,
+        "clf__gamma": "auto",
+        "clf__kernel": "linear"
+      },
+      "mean_val_f1": 0.48917412114047953,
+      "std_val_f1": 0.06393997328792879,
+      "mean_train_f1": 0.9949127408552394
+    },
+    {
+      "params": {
+        "clf__C": 5.0,
+        "clf__gamma": "scale",
+        "clf__kernel": "rbf"
+      },
+      "mean_val_f1": 0.5052348399860067,
+      "std_val_f1": 0.09074139077908393,
+      "mean_train_f1": 1.0
+    },
+    {
+      "params": {
+        "clf__C": 5.0,
+        "clf__gamma": "scale",
+        "clf__kernel": "linear"
+      },
+      "mean_val_f1": 0.4940985444150942,
+      "std_val_f1": 0.045201642601601894,
+      "mean_train_f1": 1.0
+    },
+    {
+      "params": {
+        "clf__C": 5.0,
+        "clf__gamma": "auto",
+        "clf__kernel": "rbf"
+      },
+      "mean_val_f1": 0.5052348399860067,
+      "std_val_f1": 0.09074139077908393,
+      "mean_train_f1": 1.0
+    },
+    {
+      "params": {
+        "clf__C": 5.0,
+        "clf__gamma": "auto",
+        "clf__kernel": "linear"
+      },
+      "mean_val_f1": 0.4940985444150942,
+      "std_val_f1": 0.045201642601601894,
+      "mean_train_f1": 1.0
+    },
+    {
+      "params": {
+        "clf__C": 10.0,
+        "clf__gamma": "scale",
+        "clf__kernel": "rbf"
+      },
+      "mean_val_f1": 0.5078357793552095,
+      "std_val_f1": 0.08711911728086212,
+      "mean_train_f1": 1.0
+    },
+    {
+      "params": {
+        "clf__C": 10.0,
+        "clf__gamma": "scale",
+        "clf__kernel": "linear"
+      },
+      "mean_val_f1": 0.4940985444150942,
+      "std_val_f1": 0.045201642601601894,
+      "mean_train_f1": 1.0
+    },
+    {
+      "params": {
+        "clf__C": 10.0,
+        "clf__gamma": "auto",
+        "clf__kernel": "rbf"
+      },
+      "mean_val_f1": 0.5078357793552095,
+      "std_val_f1": 0.08711911728086212,
+      "mean_train_f1": 1.0
+    },
+    {
+      "params": {
+        "clf__C": 10.0,
+        "clf__gamma": "auto",
+        "clf__kernel": "linear"
+      },
+      "mean_val_f1": 0.4940985444150942,
+      "std_val_f1": 0.045201642601601894,
+      "mean_train_f1": 1.0
+    },
+    {
+      "params": {
+        "clf__C": 30.0,
+        "clf__gamma": "scale",
+        "clf__kernel": "rbf"
+      },
+      "mean_val_f1": 0.5078357793552095,
+      "std_val_f1": 0.08711911728086212,
+      "mean_train_f1": 1.0
+    },
+    {
+      "params": {
+        "clf__C": 30.0,
+        "clf__gamma": "scale",
+        "clf__kernel": "linear"
+      },
+      "mean_val_f1": 0.4940985444150942,
+      "std_val_f1": 0.045201642601601894,
+      "mean_train_f1": 1.0
+    },
+    {
+      "params": {
+        "clf__C": 30.0,
+        "clf__gamma": "auto",
+        "clf__kernel": "rbf"
+      },
+      "mean_val_f1": 0.5078357793552095,
+      "std_val_f1": 0.08711911728086212,
+      "mean_train_f1": 1.0
+    },
+    {
+      "params": {
+        "clf__C": 30.0,
+        "clf__gamma": "auto",
+        "clf__kernel": "linear"
+      },
+      "mean_val_f1": 0.4940985444150942,
+      "std_val_f1": 0.045201642601601894,
+      "mean_train_f1": 1.0
+    }
+  ],
+  "test_metrics": {
+    "accuracy": 0.6666666666666666,
+    "macro_precision": 0.6908632807961894,
+    "macro_recall": 0.6253024753024753,
+    "macro_f1": 0.6255277553249707,
+    "weighted_precision": 0.6827991460513825,
+    "weighted_recall": 0.6666666666666666,
+    "weighted_f1": 0.643718186847727
+  }
+}

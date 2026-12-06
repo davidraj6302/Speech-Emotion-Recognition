@@ -1,0 +1,16 @@
+filepath,true_emotion,predicted_emotion
+C:\Users\lokes\OneDrive\Desktop\Minor project ECE\speech_emotion_recognition_complete_project\speech_emotion_complete\data\custom_audio\wav\english_anger_1.wav,Angry,Boredom
+C:\Users\lokes\OneDrive\Desktop\Minor project ECE\speech_emotion_recognition_complete_project\speech_emotion_complete\data\custom_audio\wav\english_anger_2.wav,Angry,Boredom
+C:\Users\lokes\OneDrive\Desktop\Minor project ECE\speech_emotion_recognition_complete_project\speech_emotion_complete\data\custom_audio\wav\english_anger_3.wav,Angry,Boredom
+C:\Users\lokes\OneDrive\Desktop\Minor project ECE\speech_emotion_recognition_complete_project\speech_emotion_complete\data\custom_audio\wav\english_anger_4.wav,Angry,Boredom
+C:\Users\lokes\OneDrive\Desktop\Minor project ECE\speech_emotion_recognition_complete_project\speech_emotion_complete\data\custom_audio\wav\english_anger_5.wav,Angry,Boredom
+C:\Users\lokes\OneDrive\Desktop\Minor project ECE\speech_emotion_recognition_complete_project\speech_emotion_complete\data\custom_audio\wav\english_happiness_1.wav,Happy,Boredom
+C:\Users\lokes\OneDrive\Desktop\Minor project ECE\speech_emotion_recognition_complete_project\speech_emotion_complete\data\custom_audio\wav\english_happiness_2.wav,Happy,Boredom
+C:\Users\lokes\OneDrive\Desktop\Minor project ECE\speech_emotion_recognition_complete_project\speech_emotion_complete\data\custom_audio\wav\english_happiness_3.wav,Happy,Boredom
+C:\Users\lokes\OneDrive\Desktop\Minor project ECE\speech_emotion_recognition_complete_project\speech_emotion_complete\data\custom_audio\wav\english_happiness_4.wav,Happy,Boredom
+C:\Users\lokes\OneDrive\Desktop\Minor project ECE\speech_emotion_recognition_complete_project\speech_emotion_complete\data\custom_audio\wav\english_happiness_5.wav,Happy,Boredom
+C:\Users\lokes\OneDrive\Desktop\Minor project ECE\speech_emotion_recognition_complete_project\speech_emotion_complete\data\custom_audio\wav\english_sadness_1.wav,Sad,Boredom
+C:\Users\lokes\OneDrive\Desktop\Minor project ECE\speech_emotion_recognition_complete_project\speech_emotion_complete\data\custom_audio\wav\english_sadness_2.wav,Sad,Boredom
+C:\Users\lokes\OneDrive\Desktop\Minor project ECE\speech_emotion_recognition_complete_project\speech_emotion_complete\data\custom_audio\wav\english_sadness_3.wav,Sad,Boredom
+C:\Users\lokes\OneDrive\Desktop\Minor project ECE\speech_emotion_recognition_complete_project\speech_emotion_complete\data\custom_audio\wav\english_sadness_4.wav,Sad,Boredom
+C:\Users\lokes\OneDrive\Desktop\Minor project ECE\speech_emotion_recognition_complete_project\speech_emotion_complete\data\custom_audio\wav\english_sadness_5.wav,Sad,Boredom

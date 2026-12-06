@@ -1,0 +1,34 @@
+{
+  "manifest_name": "custom_english_manifest",
+  "random_seed": 42,
+  "total_samples": 15,
+  "class_coverage": {
+    "num_classes": 3,
+    "classes": [
+      "Angry",
+      "Happy",
+      "Sad"
+    ],
+    "missing_from_target_seven": [
+      "Neutral",
+      "Fear",
+      "Disgust",
+      "Surprise"
+    ],
+    "dataset_specific_classes": [],
+    "is_full_seven_target": false
+  },
+  "splits": {
+    "experimental_loo": {
+      "count": 15,
+      "speakers": [
+        "unknown"
+      ],
+      "class_counts": {
+        "Angry": 5,
+        "Happy": 5,
+        "Sad": 5
+      }
+    }
+  }
+}

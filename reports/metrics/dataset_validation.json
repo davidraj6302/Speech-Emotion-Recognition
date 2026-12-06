@@ -1,0 +1,121 @@
+{
+  "emodb": {
+    "total_records": 535,
+    "is_valid": true,
+    "missing_files": [],
+    "missing_labels": [],
+    "duplicate_paths": {},
+    "duplicate_recordings": {},
+    "invalid_audio": [],
+    "speaker_overlaps": {},
+    "class_counts": {
+      "Angry": 127,
+      "Boredom": 81,
+      "Disgust": 46,
+      "Fear": 69,
+      "Happy": 71,
+      "Neutral": 79,
+      "Sad": 62
+    },
+    "split_class_counts": {
+      "test": {
+        "Angry": 55,
+        "Boredom": 36,
+        "Disgust": 26,
+        "Fear": 33,
+        "Happy": 27,
+        "Neutral": 27,
+        "Sad": 27
+      },
+      "train": {
+        "Angry": 60,
+        "Boredom": 35,
+        "Disgust": 12,
+        "Fear": 29,
+        "Happy": 34,
+        "Neutral": 43,
+        "Sad": 30
+      },
+      "val": {
+        "Angry": 12,
+        "Boredom": 10,
+        "Disgust": 8,
+        "Fear": 7,
+        "Happy": 10,
+        "Neutral": 9,
+        "Sad": 5
+      }
+    },
+    "imbalance_ratio_max_min": 2.761,
+    "class_coverage": {
+      "num_classes": 7,
+      "classes": [
+        "Angry",
+        "Boredom",
+        "Disgust",
+        "Fear",
+        "Happy",
+        "Neutral",
+        "Sad"
+      ],
+      "missing_from_target_seven": [
+        "Surprise"
+      ],
+      "dataset_specific_classes": [
+        "Boredom"
+      ],
+      "is_full_seven_target": false
+    },
+    "duration_stats_sec": {
+      "count": 535,
+      "min": 1.129,
+      "mean": 2.633,
+      "max": 8.978
+    }
+  },
+  "custom_english": {
+    "total_records": 15,
+    "is_valid": true,
+    "missing_files": [],
+    "missing_labels": [],
+    "duplicate_paths": {},
+    "duplicate_recordings": {},
+    "invalid_audio": [],
+    "speaker_overlaps": {},
+    "class_counts": {
+      "Angry": 5,
+      "Happy": 5,
+      "Sad": 5
+    },
+    "split_class_counts": {
+      "experimental_loo": {
+        "Angry": 5,
+        "Happy": 5,
+        "Sad": 5
+      }
+    },
+    "imbalance_ratio_max_min": 1.0,
+    "class_coverage": {
+      "num_classes": 3,
+      "classes": [
+        "Angry",
+        "Happy",
+        "Sad"
+      ],
+      "missing_from_target_seven": [
+        "Neutral",
+        "Fear",
+        "Disgust",
+        "Surprise"
+      ],
+      "dataset_specific_classes": [],
+      "is_full_seven_target": false
+    },
+    "duration_stats_sec": {
+      "count": 15,
+      "min": 1.6,
+      "mean": 4.256,
+      "max": 9.024
+    }
+  }
+}

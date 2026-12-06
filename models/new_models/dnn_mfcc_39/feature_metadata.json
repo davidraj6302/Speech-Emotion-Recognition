@@ -1,0 +1,36 @@
+{
+  "config_name": "mfcc_39",
+  "sample_rate": 16000,
+  "n_mfcc": 13,
+  "n_fft": 512,
+  "hop_length": 160,
+  "win_length": 400,
+  "window": "hann",
+  "n_mels": 40,
+  "fmin": 20.0,
+  "fmax": 8000.0,
+  "feature_order": [
+    "mfcc_0..12",
+    "delta_mfcc_0..12",
+    "delta2_mfcc_0..12"
+  ],
+  "delta_params": {
+    "orders": [
+      1,
+      2
+    ],
+    "width": 9,
+    "mode": "nearest",
+    "short_audio_handling": "adaptive_odd_width_or_edge_pad"
+  },
+  "normalization": "audio_peak_normalization_before_stft_plus_train_only_standard_scaler",
+  "frame_dim": 39,
+  "pooling_stats": [
+    "mean",
+    "std",
+    "median",
+    "p10",
+    "p90"
+  ],
+  "pooled_dim": 195
+}

@@ -1,0 +1,35 @@
+{
+  "model_key": "hybrid_dnn_hnn_hmm",
+  "display_name": "DNN-HNN-HMM Hybrid",
+  "model_family": "calibrated_hybrid_ensemble",
+  "dataset": "emodb",
+  "language": "deu",
+  "feature_config": "mfcc_39",
+  "classes": [
+    "Angry",
+    "Boredom",
+    "Disgust",
+    "Fear",
+    "Happy",
+    "Neutral",
+    "Sad"
+  ],
+  "train_samples": 243,
+  "val_samples": 61,
+  "test_samples": 231,
+  "speaker_disjoint": true,
+  "base_strategy": "prediction_level_fusion",
+  "alpha_dnn_hnn": 0.5,
+  "weight_hmm": 0.5,
+  "val_macro_f1": 0.8791574173529061,
+  "improved_over_dnn_hnn_on_val": true,
+  "test_metrics": {
+    "accuracy": 0.7012987012987013,
+    "macro_precision": 0.7149589645650084,
+    "macro_recall": 0.6716302216302216,
+    "macro_f1": 0.6775993761039053,
+    "weighted_precision": 0.7052723088055556,
+    "weighted_recall": 0.7012987012987013,
+    "weighted_f1": 0.6867873281248763
+  }
+}

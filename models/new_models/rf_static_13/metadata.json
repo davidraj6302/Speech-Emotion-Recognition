@@ -1,0 +1,309 @@
+{
+  "model_key": "rf_static_13",
+  "display_name": "Random Forest (Static 13 MFCC)",
+  "model_family": "classical_ml",
+  "dataset": "emodb",
+  "language": "deu",
+  "feature_config": "mfcc_static_13",
+  "input_dim": 65,
+  "classes": [
+    "Angry",
+    "Boredom",
+    "Disgust",
+    "Fear",
+    "Happy",
+    "Neutral",
+    "Sad"
+  ],
+  "train_samples": 304,
+  "test_samples": 231,
+  "speaker_disjoint": true,
+  "cv_protocol": "5-fold GroupKFold over 6 EmoDB training speakers",
+  "cv_best_macro_f1": 0.48491884086463444,
+  "best_params": {
+    "clf__max_depth": null,
+    "clf__min_samples_leaf": 1,
+    "clf__n_estimators": 600
+  },
+  "cv_results": [
+    {
+      "params": {
+        "clf__max_depth": "None",
+        "clf__min_samples_leaf": 1,
+        "clf__n_estimators": 200
+      },
+      "mean_val_f1": 0.46925238662516655,
+      "std_val_f1": 0.11025947341302075,
+      "mean_train_f1": 1.0
+    },
+    {
+      "params": {
+        "clf__max_depth": "None",
+        "clf__min_samples_leaf": 1,
+        "clf__n_estimators": 400
+      },
+      "mean_val_f1": 0.48259859795845744,
+      "std_val_f1": 0.10103716304468317,
+      "mean_train_f1": 1.0
+    },
+    {
+      "params": {
+        "clf__max_depth": "None",
+        "clf__min_samples_leaf": 1,
+        "clf__n_estimators": 600
+      },
+      "mean_val_f1": 0.48491884086463444,
+      "std_val_f1": 0.0941718283563124,
+      "mean_train_f1": 1.0
+    },
+    {
+      "params": {
+        "clf__max_depth": "None",
+        "clf__min_samples_leaf": 2,
+        "clf__n_estimators": 200
+      },
+      "mean_val_f1": 0.4588004322538846,
+      "std_val_f1": 0.0974262452278323,
+      "mean_train_f1": 0.9993089852244783
+    },
+    {
+      "params": {
+        "clf__max_depth": "None",
+        "clf__min_samples_leaf": 2,
+        "clf__n_estimators": 400
+      },
+      "mean_val_f1": 0.46400437483846446,
+      "std_val_f1": 0.09208452952199388,
+      "mean_train_f1": 1.0
+    },
+    {
+      "params": {
+        "clf__max_depth": "None",
+        "clf__min_samples_leaf": 2,
+        "clf__n_estimators": 600
+      },
+      "mean_val_f1": 0.4718997837212446,
+      "std_val_f1": 0.09086737691856439,
+      "mean_train_f1": 1.0
+    },
+    {
+      "params": {
+        "clf__max_depth": "None",
+        "clf__min_samples_leaf": 4,
+        "clf__n_estimators": 200
+      },
+      "mean_val_f1": 0.46998379195911566,
+      "std_val_f1": 0.06935998019342589,
+      "mean_train_f1": 0.9971486881589847
+    },
+    {
+      "params": {
+        "clf__max_depth": "None",
+        "clf__min_samples_leaf": 4,
+        "clf__n_estimators": 400
+      },
+      "mean_val_f1": 0.4705606151149472,
+      "std_val_f1": 0.08203800516324837,
+      "mean_train_f1": 0.996054423773581
+    },
+    {
+      "params": {
+        "clf__max_depth": "None",
+        "clf__min_samples_leaf": 4,
+        "clf__n_estimators": 600
+      },
+      "mean_val_f1": 0.478881886480958,
+      "std_val_f1": 0.08384857936593798,
+      "mean_train_f1": 0.9968748197285733
+    },
+    {
+      "params": {
+        "clf__max_depth": 15,
+        "clf__min_samples_leaf": 1,
+        "clf__n_estimators": 200
+      },
+      "mean_val_f1": 0.46925238662516655,
+      "std_val_f1": 0.11025947341302075,
+      "mean_train_f1": 1.0
+    },
+    {
+      "params": {
+        "clf__max_depth": 15,
+        "clf__min_samples_leaf": 1,
+        "clf__n_estimators": 400
+      },
+      "mean_val_f1": 0.48259859795845744,
+      "std_val_f1": 0.10103716304468317,
+      "mean_train_f1": 1.0
+    },
+    {
+      "params": {
+        "clf__max_depth": 15,
+        "clf__min_samples_leaf": 1,
+        "clf__n_estimators": 600
+      },
+      "mean_val_f1": 0.48491884086463444,
+      "std_val_f1": 0.0941718283563124,
+      "mean_train_f1": 1.0
+    },
+    {
+      "params": {
+        "clf__max_depth": 15,
+        "clf__min_samples_leaf": 2,
+        "clf__n_estimators": 200
+      },
+      "mean_val_f1": 0.4588004322538846,
+      "std_val_f1": 0.0974262452278323,
+      "mean_train_f1": 0.9993089852244783
+    },
+    {
+      "params": {
+        "clf__max_depth": 15,
+        "clf__min_samples_leaf": 2,
+        "clf__n_estimators": 400
+      },
+      "mean_val_f1": 0.46400437483846446,
+      "std_val_f1": 0.09208452952199388,
+      "mean_train_f1": 1.0
+    },
+    {
+      "params": {
+        "clf__max_depth": 15,
+        "clf__min_samples_leaf": 2,
+        "clf__n_estimators": 600
+      },
+      "mean_val_f1": 0.4718997837212446,
+      "std_val_f1": 0.09086737691856439,
+      "mean_train_f1": 1.0
+    },
+    {
+      "params": {
+        "clf__max_depth": 15,
+        "clf__min_samples_leaf": 4,
+        "clf__n_estimators": 200
+      },
+      "mean_val_f1": 0.46998379195911566,
+      "std_val_f1": 0.06935998019342589,
+      "mean_train_f1": 0.9971486881589847
+    },
+    {
+      "params": {
+        "clf__max_depth": 15,
+        "clf__min_samples_leaf": 4,
+        "clf__n_estimators": 400
+      },
+      "mean_val_f1": 0.4705606151149472,
+      "std_val_f1": 0.08203800516324837,
+      "mean_train_f1": 0.996054423773581
+    },
+    {
+      "params": {
+        "clf__max_depth": 15,
+        "clf__min_samples_leaf": 4,
+        "clf__n_estimators": 600
+      },
+      "mean_val_f1": 0.478881886480958,
+      "std_val_f1": 0.08384857936593798,
+      "mean_train_f1": 0.9968748197285733
+    },
+    {
+      "params": {
+        "clf__max_depth": 25,
+        "clf__min_samples_leaf": 1,
+        "clf__n_estimators": 200
+      },
+      "mean_val_f1": 0.46925238662516655,
+      "std_val_f1": 0.11025947341302075,
+      "mean_train_f1": 1.0
+    },
+    {
+      "params": {
+        "clf__max_depth": 25,
+        "clf__min_samples_leaf": 1,
+        "clf__n_estimators": 400
+      },
+      "mean_val_f1": 0.48259859795845744,
+      "std_val_f1": 0.10103716304468317,
+      "mean_train_f1": 1.0
+    },
+    {
+      "params": {
+        "clf__max_depth": 25,
+        "clf__min_samples_leaf": 1,
+        "clf__n_estimators": 600
+      },
+      "mean_val_f1": 0.48491884086463444,
+      "std_val_f1": 0.0941718283563124,
+      "mean_train_f1": 1.0
+    },
+    {
+      "params": {
+        "clf__max_depth": 25,
+        "clf__min_samples_leaf": 2,
+        "clf__n_estimators": 200
+      },
+      "mean_val_f1": 0.4588004322538846,
+      "std_val_f1": 0.0974262452278323,
+      "mean_train_f1": 0.9993089852244783
+    },
+    {
+      "params": {
+        "clf__max_depth": 25,
+        "clf__min_samples_leaf": 2,
+        "clf__n_estimators": 400
+      },
+      "mean_val_f1": 0.46400437483846446,
+      "std_val_f1": 0.09208452952199388,
+      "mean_train_f1": 1.0
+    },
+    {
+      "params": {
+        "clf__max_depth": 25,
+        "clf__min_samples_leaf": 2,
+        "clf__n_estimators": 600
+      },
+      "mean_val_f1": 0.4718997837212446,
+      "std_val_f1": 0.09086737691856439,
+      "mean_train_f1": 1.0
+    },
+    {
+      "params": {
+        "clf__max_depth": 25,
+        "clf__min_samples_leaf": 4,
+        "clf__n_estimators": 200
+      },
+      "mean_val_f1": 0.46998379195911566,
+      "std_val_f1": 0.06935998019342589,
+      "mean_train_f1": 0.9971486881589847
+    },
+    {
+      "params": {
+        "clf__max_depth": 25,
+        "clf__min_samples_leaf": 4,
+        "clf__n_estimators": 400
+      },
+      "mean_val_f1": 0.4705606151149472,
+      "std_val_f1": 0.08203800516324837,
+      "mean_train_f1": 0.996054423773581
+    },
+    {
+      "params": {
+        "clf__max_depth": 25,
+        "clf__min_samples_leaf": 4,
+        "clf__n_estimators": 600
+      },
+      "mean_val_f1": 0.478881886480958,
+      "std_val_f1": 0.08384857936593798,
+      "mean_train_f1": 0.9968748197285733
+    }
+  ],
+  "test_metrics": {
+    "accuracy": 0.5800865800865801,
+    "macro_precision": 0.6187228493350941,
+    "macro_recall": 0.5264864764864764,
+    "macro_f1": 0.5126063854572205,
+    "weighted_precision": 0.6086033392155842,
+    "weighted_recall": 0.5800865800865801,
+    "weighted_f1": 0.5397259871457878
+  }
+}

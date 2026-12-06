@@ -1,0 +1,33 @@
+{
+  "selected_model": "SVM",
+  "labels": [
+    "anger",
+    "boredom",
+    "disgust",
+    "fear",
+    "happiness",
+    "neutral",
+    "sadness"
+  ],
+  "sample_rate": 16000,
+  "train_samples": 304,
+  "test_samples": 231,
+  "metrics": [
+    {
+      "model": "SVM",
+      "cv_macro_f1": 0.5753170624847181,
+      "accuracy": 0.670995670995671,
+      "macro_precision": 0.7012401269653799,
+      "macro_recall": 0.6203703703703703,
+      "macro_f1": 0.6302782828362371
+    },
+    {
+      "model": "Random Forest",
+      "cv_macro_f1": 0.5286275863368094,
+      "accuracy": 0.5844155844155844,
+      "macro_precision": 0.6293069192571538,
+      "macro_recall": 0.5341880341880342,
+      "macro_f1": 0.5277913056982825
+    }
+  ]
+}
